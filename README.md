@@ -82,7 +82,7 @@ our fast and hassle-free environment.
 
 ## Testing & Automation
 
-- [Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent) - Python MCP server exposing 62 ADB/WebDriverAgent tools for AI-driven Android and iOS test automation. Gives any MCP client (Claude, Cursor, Codex, etc.) programmatic control over real physical devices and emulators. `pip install ghost-in-the-droid`
+- [Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent) - Python MCP server exposing 66 ADB/WebDriverAgent tools for AI-driven Android and iOS test automation. Gives any MCP client (Claude, Cursor, Codex, etc.) programmatic control over real physical devices and emulators. Ghost 2.0 scored highest of four harnesses on MobileWorld on one model ([benchmark](https://ghostinthedroid.com/blog/ghost-2-0/)). `pip install ghost-in-the-droid`
 
 ## GUI Tool
 - [Android tool for mac](https://github.com/mortenjust/androidtool-mac) - One-click screenshots, video recordings, APK installations for Android phones and smartwatches connected to your Mac.
